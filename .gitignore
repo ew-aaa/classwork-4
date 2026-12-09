@@ -12,3 +12,4 @@ initGitHubRepo.sh
 updateGitHubRepo.sh
 # Compiled Python bytecode
 *.py[cod]
+__pycache__/

@@ -1,4 +1,6 @@
 {
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv",
+    "python.terminal.activateEnvironment": true,
     "terminal.integrated.profiles.windows": {
         "PowerShell": {
           "source": "PowerShell",
